@@ -1,5 +1,4 @@
-# DIY-project4
-CarDekho Market Trends Analysis
+# DIY-project4 - CarDekho Market Trends Analysis
 
 An exploratory data analysis project on CarDekho used-car data to uncover pricing, sales, and depreciation trends.
 
@@ -7,9 +6,9 @@ An exploratory data analysis project on CarDekho used-car data to uncover pricin
 Vehicle pricing and manufacturing-year trends
 Popular vehicles, fuel types, sellers and transmissions
 Vehicle depreciation and brand-wise value retention
-Factors associated with depreciation such as age, kilometres driven and ownership
-🛠️ Tools Used:
+Factors associated with depreciation such as age, kilometres driven and ownership.
 
+🛠️ Tools Used:
 Python • Pandas • NumPy • Matplotlib • Seaborn • Google Colab
 
 📌 Dataset
